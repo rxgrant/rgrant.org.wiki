@@ -10,13 +10,14 @@
 
 To keep increasing in value, Bitcoin must add users without
 destroying its story for ultimate financial independence.  The
-purpose of this spreadsheet is to highlight the tension between
+**purpose of this spreadsheet is to highlight the tension** (in
+the two red columns) between:
 
-* money that is worth more for attracting new users through low
-  fees, and
+* money that is worth more *for attracting new users* through low
+  fees; and
 
-* money that retains its worth through easier decentralization
-  which protects financial independence.
+* money that retains its worth *through easier decentralization
+  which protects financial independence*.
 
 Ultimate financial independence relies on the number of full
 validating nodes much more than the number of mining pools,
@@ -27,18 +28,23 @@ because
 * they should be in households; which are much harder to control
   than businesses.
 
-### this doesn't address mining centralization ###
+### mining centralization can be addressed ###
 
 Miner centralization is normal, temporary, and changeable.  It's
 normal because electricity rates vary around the world, and
-miners in those areas have an inherent advantage.  It's temporary
-because if you look at the history of miners and pools, they
-change; and also hardware developments (like 21co's mini-miner)
-could change the landscape.  It's changeable because software
-developments like IBLT and the fast relay network can drastically
-improve propagation rates for miners, to the point that they only
-need send two bytes (of nonce) to a well-positioned hub, to
-announce a new block.
+miners in some areas have an inherent advantage; at least until
+the northern hemisphere starts using renewable electrical
+heating.  It's temporary because if you look at the history of
+miners and pools, they change; and also hardware developments
+(like 21co's mini-miner) could change the landscape.  It's
+changeable because software developments like IBLT and the fast
+relay network can drastically improve propagation rates for
+miners, to the point that they only need send two bytes (of
+nonce) to a well-positioned hub, to announce a new block.
+
+In proposals that allow miners to choose paramaters, a persistent
+landscape of miner centralization could be created.  This
+spreadsheet assumes no such mechanism is in play.
 
 ### more about household nodes ###
 
