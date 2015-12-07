@@ -1,4 +1,4 @@
-PGP: [14E4 E234 8B89 CDF6 pgp@rgrant.org](http://pgp.mit.edu/pks/lookup?op=get&search=0x14E4E2348B89CDF6)
+PGP: [14E4 E234 8B89 CDF6 <pgp@rgrant.org>](http://pgp.mit.edu/pks/lookup?op=get&search=0x14E4E2348B89CDF6)
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
