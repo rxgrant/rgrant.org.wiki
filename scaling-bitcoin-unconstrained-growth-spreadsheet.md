@@ -51,8 +51,9 @@ metric would be to measure whether their aim was correct.
 BIP102 looks for temporary compromise, without asking what would
 be necessary to make sound decisions.
 
-This spreadsheet asks: **What is the cost is of growth necessary to
-keep fees from driving away new users?**
+This spreadsheet asks: **(for a chosen new user rate) What is the
+cost is of growth necessary to keep fees from driving away new
+users?**
 
 ### censorship resistance is critical ###
 
