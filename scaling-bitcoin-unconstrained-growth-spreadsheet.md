@@ -27,6 +27,19 @@ because
 * they should be in households; which are much harder to control
   than businesses.
 
+### this doesn't address mining centralization ###
+
+Miner centralization is normal, temporary, and changeable.  It's
+normal because electricity rates vary around the world, and
+miners in those areas have an inherent advantage.  It's temporary
+because if you look at the history of miners and pools, they
+change; and also hardware developments (like 21co's mini-miner)
+could change the landscape.  It's changeable because software
+developments like IBLT and the fast relay network can drastically
+improve propagation rates for miners, to the point that they only
+need send two bytes (of nonce) to a well-positioned hub, to
+announce a new block.
+
 ### more about household nodes ###
 
 Rational miners should desire that validating nodes protect miners
@@ -51,9 +64,10 @@ metric would be to measure whether their aim was correct.
 BIP102 looks for temporary compromise, without asking what would
 be necessary to make sound decisions.
 
-This spreadsheet asks: **(for a chosen new user rate) What is the
-cost is of growth necessary to keep fees from driving away new
-users?**
+This spreadsheet asks: (for a chosen new user rate) **What is the
+explicit network bandwith cost, and implied centralizing effect
+against full nodes, of blockchain growth necessary to keep fees
+from driving away new users?**
 
 ### censorship resistance is critical ###
 
